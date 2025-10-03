@@ -26,3 +26,16 @@
     color: var(--text-color-primary);
     box-shadow: 0px 4px 16px rgba(2, 6, 23, 0.251);
 }
+
+.text-2xl{
+    font-size: 24px;
+    line-height: 135%;
+    font-weight: 800;
+}
+
+.text-lg{
+    font-size: 14px;
+    line-height: 140%;
+    font-weight: 800;
+}
+

@@ -70,10 +70,14 @@ main #featured{
             bottom: 0;
             padding: 24px;
 
+            &:has(.text-lg){
+                padding: 12px;
+            }
+
             h2{
                 margin-top: 8px;
-                font-size: 24px/135%;
                 font-weight: 700;
+
             }
         }
     }
