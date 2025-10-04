@@ -10,6 +10,32 @@ img{
     max-width: 100%;
 }
 
+section header{
+    border-top: 1px solid var(--stroke-color);
+    padding-block: 12px 24px;
+    
+     a{
+        justify-self: end;
+        align-items: center;
+        gap: 4px;
+
+        span{
+            background-image: url(../assets/icons/ArrowRight.svg);
+            height: 16px;
+            width: 16px;
+        }
+
+        &:hover span{
+            background-image: url(../assets/icons/ArrowRight-hover.svg);
+        }
+
+        &:hover strong{
+            color: var(--brand-color-light);
+        }
+    }
+
+}
+
 .container{
     max-width: 1280px;
     padding-inline: 32px;
@@ -43,6 +69,7 @@ header #secondary-menu{
 
 main{
     margin-top: 40px;
+    gap: 80px;
 }
 
 main #featured{
@@ -82,3 +109,38 @@ main #featured{
         }
     }
 }
+
+main #weekly{
+    img{
+        height: 160px;
+    }
+
+    header h3{
+        font-size: 14px;
+        line-height: 145%;
+        font-weight: 400;
+        color: var(--text-color-secondary);
+    }
+
+    figure{
+        position: relative;
+
+        .content-tag{
+            position: absolute;
+            top: 8px;
+            left: 8px;
+        }
+
+        p{
+            margin-top: 8px;
+            font-weight: 800;
+            font-size: 16px;
+            line-height: 140%;
+        }
+    }
+}
+
+#weekly div:nth-child(1){
+    grid-template-columns: repeat(4, 292px);
+}
+
