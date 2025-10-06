@@ -69,10 +69,20 @@ header #secondary-menu {
 
 main {
     margin-top: 40px;
-    gap: 80px;
+    row-gap: 80px;
+    column-gap: 32px;
+
+    grid-template-columns: 2fr 1.5fr;
+
+    grid-template-areas: 
+    "featured featured" 
+    "weekly weekly" 
+    "ai aside";
 }
 
 main #featured {
+    grid-area: featured;
+
     img {
         height: 100%;
         object-fit: cover;
@@ -111,6 +121,8 @@ main #featured {
 }
 
 main #weekly {
+    grid-area: weekly;
+
     img {
         height: 160px;
     }
@@ -149,20 +161,78 @@ main #weekly {
     justify-content: space-between;
 }
 
-.ai-header h3, a {
+#ai{
+    grid-area: ai;
+
+    img{
+        width: 176px;
+        aspect-ratio: 1/1;
+        object-fit: cover;
+    }
+}
+
+#ai{
+    img{
+        width: 176px;
+        aspect-ratio: 1/1;
+        object-fit: cover;
+    }
+
+    h3{
+        font-size: 16px;
+        line-height: 140%;
+        font-weight: 800;
+        margin-block: 8px 4px;
+    }
+}
+
+.ai-header h4, .ai-header a {
     font-size: 14px;
     line-height: 145%;
     font-weight: 700;
     color: var(--text-color-secondary);
 }
 
-.more-header h3, a {
+.more-header h4, .more-header a {
     font-size: 14px;
     line-height: 145%;
     font-weight: 700;
     color: var(--text-color-secondary);
 }
 
+aside{
+    grid-area: aside;
 
+    #ads{
+        img{
+            height: 280px;
+            width: 488px;
+        }
+    }
+}
 
+#more{
+    margin-top: 32px;
+    height: 100%;
 
+    h3{
+        margin-top: 8px;
+    }
+
+    img{
+        width: 72px;
+        aspect-ratio: 1/1;
+        object-fit: cover;
+        border-radius: 4px;
+    }
+
+    article{
+        display: flex;
+        align-items: flex-start;
+        gap: 16px;
+    }
+
+    article div:last-child{
+        flex: 1;
+    }
+}
